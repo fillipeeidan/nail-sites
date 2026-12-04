@@ -1954,8 +1954,8 @@ button {
     height: 100%;
     object-fit: cover;
     object-position: center;
-    filter: saturate(0.85);
-    opacity: 0.38;
+    filter: saturate(0.92);
+    opacity: 0.62;
 }
 
 /* Sobreposição Marrom-Vinho da Paleta */
@@ -1963,9 +1963,7 @@ button {
     position: absolute;
     inset: 0;
     z-index: 2;
-    background: linear-gradient(180deg, rgba(35, 16, 15, 0.94) 0%, rgba(46, 23, 21, 0.88) 50%, rgba(20, 9, 8, 0.97) 100%);
-    backdrop-filter: blur(2px);
-    -webkit-backdrop-filter: blur(2px);
+    background: linear-gradient(180deg, rgba(30, 14, 13, 0.78) 0%, rgba(38, 18, 16, 0.58) 45%, rgba(30, 14, 13, 0.68) 72%, rgba(18, 8, 7, 0.94) 90%, rgba(16, 7, 6, 0.97) 100%);
     pointer-events: none;
 }
 
@@ -2027,10 +2025,11 @@ button {
 .contact-subtitle {
     font-family: var(--font-body);
     font-size: var(--text-base);
-    color: #e4d0cb;
+    color: #efe0dc;
     line-height: 1.65;
     max-width: 620px;
     margin: 0 auto;
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.45);
 }
 
 /* Grade de Cartões de Contato e Endereço */
@@ -2052,7 +2051,7 @@ button {
 }
 
 .contact-card {
-    background: rgba(46, 23, 21, 0.65);
+    background: rgba(38, 18, 16, 0.74);
     border: 1px solid rgba(230, 193, 184, 0.2);
     border-radius: var(--radius-md);
     padding: 2.5rem 2rem;
@@ -2224,7 +2223,7 @@ button {
 .footer-copyright {
     font-family: var(--font-body);
     font-size: 0.8125rem;
-    color: #9c847e;
+    color: #cbb6b0;
     margin-top: 0.5rem;
 }
 
