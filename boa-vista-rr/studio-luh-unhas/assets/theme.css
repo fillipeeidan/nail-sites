@@ -1,0 +1,302 @@
+/* ==========================================================================
+   TEMA PERSONALIZADO — LISLUH (ESPAÇO DE UNHAS)
+   Paleta: Dourado Champagne (#c89f40 / #edd892), Marfim (#fcfaf5) e Preto Obsidiana (#17130e)
+   Tipografia preservada integralmente do design system original.
+   ========================================================================== */
+
+:root {
+    --color-primary: #a67f28;
+    --color-primary-hover: #8b681d;
+    --color-primary-active: #705315;
+    --color-primary-light: rgba(166, 127, 40, 0.10);
+    --color-primary-glow: rgba(200, 159, 64, 0.30);
+
+    --color-secondary: #edd892;
+    --color-secondary-soft: rgba(237, 216, 146, 0.28);
+    --color-secondary-glow: rgba(237, 216, 146, 0.52);
+
+    --color-accent: #c8a24b;
+    --color-accent-hover: #b38d37;
+    --color-accent-light: rgba(200, 162, 75, 0.14);
+
+    --bg-canvas: #f2ece0;
+    --bg-frame: #fcfaf5;
+    --bg-surface: #f7f2e7;
+    --bg-surface-white: #ffffff;
+    --bg-surface-elevated: #ffffff;
+    --bg-glass: rgba(255, 255, 255, 0.88);
+
+    --text-title: #17130e;
+    --text-subtitle: #332b20;
+    --text-body: #524637;
+    --text-muted: #7d6f5c;
+    --text-on-primary: #17130e;
+
+    --border-hairline: rgba(166, 127, 40, 0.14);
+    --border-light: rgba(166, 127, 40, 0.24);
+    --border-medium: rgba(166, 127, 40, 0.40);
+
+    --shadow-subtle: 0 4px 16px rgba(23, 19, 14, 0.05);
+    --shadow-card: 0 10px 30px -5px rgba(166, 127, 40, 0.10), 0 4px 12px rgba(23, 19, 14, 0.04);
+    --shadow-elevated: 0 20px 45px -10px rgba(166, 127, 40, 0.16), 0 8px 20px rgba(23, 19, 14, 0.06);
+    --shadow-frame: 0 24px 70px rgba(23, 19, 14, 0.10);
+    --shadow-btn: 0 8px 24px rgba(166, 127, 40, 0.26);
+    --shadow-btn-hover: 0 12px 30px rgba(166, 127, 40, 0.38);
+}
+
+/* Header & Logos Transparentes */
+.site-header {
+    background-color: rgba(252, 250, 245, 0.90);
+}
+
+.header-inner {
+    padding: 0.9rem 2.5rem;
+}
+
+.brand-logo-img {
+    height: 58px;
+    width: auto;
+    max-width: 170px;
+    object-fit: contain;
+    display: block;
+}
+
+.mobile-drawer .brand-logo-img {
+    height: 68px;
+    max-width: 200px;
+}
+
+.footer-logo-img {
+    height: 78px;
+    width: auto;
+    max-width: 220px;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto;
+}
+
+@media (max-width: 1024px) {
+    .header-inner {
+        padding: 0.75rem 1.5rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .brand-logo-img {
+        height: 48px;
+    }
+}
+
+/* Botões Dourado Champagne & Preto Obsidiana */
+.btn-primary {
+    background: linear-gradient(135deg, #c89f40 0%, #e4c268 100%);
+    color: #17130e;
+    border: 1px solid rgba(138, 102, 24, 0.25);
+}
+
+.btn-primary:hover {
+    background: linear-gradient(135deg, #b88e30 0%, #d9b555 100%);
+    color: #17130e;
+}
+
+.btn-hero-dark {
+    background: linear-gradient(135deg, #18140f 0%, #2e251a 100%);
+    color: #f3df9b;
+    border: 1px solid rgba(237, 216, 146, 0.30);
+    box-shadow: 0 10px 26px rgba(23, 19, 14, 0.34);
+}
+
+.btn-hero-dark:hover {
+    background: linear-gradient(135deg, #0f0c09 0%, #211a12 100%);
+    color: #ffffff;
+    box-shadow: 0 14px 32px rgba(23, 19, 14, 0.46);
+}
+
+/* Hero & Drawer */
+.mobile-drawer {
+    box-shadow: -10px 0 30px rgba(23, 19, 14, 0.16);
+}
+
+.mobile-drawer-backdrop {
+    background: rgba(23, 19, 14, 0.45);
+}
+
+.hero-section {
+    background: radial-gradient(circle at 75% 50%, rgba(237, 216, 146, 0.38) 0%, rgba(247, 242, 231, 0.72) 45%, transparent 75%);
+}
+
+.hero-visual-backdrop {
+    background: radial-gradient(circle, var(--color-secondary) 0%, rgba(237, 216, 146, 0) 70%);
+}
+
+/* Seção Sobre */
+.about-section {
+    background-color: #17130e;
+    color: #ece4d3;
+}
+
+.about-watermark {
+    color: rgba(237, 216, 146, 0.045);
+}
+
+.about-image-wrapper {
+    background-color: #241d15;
+    border-color: rgba(237, 216, 146, 0.28);
+}
+
+.about-text {
+    color: #e2d9c8;
+}
+
+/* Seção Diferenciais */
+.benefits-section {
+    background-color: #faf6ec;
+}
+
+.benefit-icon-wrapper {
+    background-color: #f3ead3;
+    color: #9c751e;
+}
+
+/* Seção Preços & Flip Cards */
+.pricing-section {
+    background: radial-gradient(ellipse 100% 75% at 50% 0%, #463822 0%, #241c11 48%, #120e09 100%);
+    color: #f2eadb;
+}
+
+.flip-card-front {
+    background: rgba(28, 22, 15, 0.88);
+    border-color: rgba(237, 216, 146, 0.24);
+}
+
+.flip-card:hover .flip-card-front {
+    border-color: rgba(237, 216, 146, 0.46);
+}
+
+.card-media-wrapper {
+    background: #14100b;
+}
+
+.card-desc {
+    color: #dfd6c3;
+}
+
+.btn-flip-trigger,
+.table-price-btn {
+    background: linear-gradient(135deg, #c89f40 0%, #e4c268 100%);
+    color: #17130e;
+    box-shadow: 0 4px 14px rgba(166, 127, 40, 0.30);
+    border-color: rgba(255, 255, 255, 0.20);
+}
+
+.btn-flip-trigger:hover,
+.table-price-btn:hover {
+    background: linear-gradient(135deg, #b88e30 0%, #d9b555 100%);
+    color: #17130e;
+    box-shadow: 0 6px 20px rgba(200, 159, 64, 0.45);
+}
+
+.flip-card-back {
+    background: rgba(22, 18, 12, 0.96);
+    border-color: rgba(237, 216, 146, 0.24);
+}
+
+.table-card-header {
+    border-bottom-color: rgba(237, 216, 146, 0.16);
+}
+
+.table-items-list {
+    scrollbar-color: rgba(237, 216, 146, 0.38) transparent;
+}
+
+.table-service-name {
+    color: #f3ecdd;
+}
+
+.table-dots {
+    border-bottom-color: rgba(237, 216, 146, 0.25);
+}
+
+/* Galeria & Lightbox */
+.gallery-card {
+    border-color: var(--border-hairline);
+}
+
+.gallery-card:hover {
+    box-shadow: 0 16px 36px rgba(23, 19, 14, 0.14);
+    border-color: rgba(166, 127, 40, 0.42);
+}
+
+.gallery-card-overlay {
+    background: linear-gradient(to top, rgba(20, 16, 11, 0.88) 0%, rgba(20, 16, 11, 0.30) 45%, transparent 100%);
+}
+
+.gallery-tag {
+    background: rgba(200, 159, 64, 0.92);
+    color: #17130e;
+}
+
+.gallery-zoom-btn:hover {
+    box-shadow: 0 8px 24px rgba(166, 127, 40, 0.20);
+}
+
+.lightbox-overlay {
+    background: rgba(14, 11, 8, 0.94);
+}
+
+.lightbox-caption {
+    color: #f2eadb;
+}
+
+.modal-overlay {
+    background: rgba(23, 19, 14, 0.62);
+}
+
+/* Seção Contato & Rodapé */
+.contact-section {
+    background-color: #14100b;
+    border-top-color: rgba(237, 216, 146, 0.20);
+}
+
+.contact-overlay {
+    background: linear-gradient(180deg, rgba(20, 16, 11, 0.80) 0%, rgba(26, 20, 13, 0.62) 45%, rgba(20, 16, 11, 0.72) 72%, rgba(14, 11, 8, 0.94) 90%, rgba(12, 9, 6, 0.98) 100%);
+}
+
+.contact-monogram {
+    background: rgba(26, 20, 13, 0.65);
+    border-color: rgba(237, 216, 146, 0.40);
+}
+
+.contact-subtitle {
+    color: #efe7d6;
+}
+
+.contact-card {
+    background: rgba(26, 20, 13, 0.78);
+    border-color: rgba(237, 216, 146, 0.24);
+}
+
+.contact-card:hover {
+    border-color: rgba(237, 216, 146, 0.50);
+}
+
+.contact-icon-wrapper {
+    background: rgba(200, 159, 64, 0.22);
+    border-color: rgba(237, 216, 146, 0.35);
+}
+
+.contact-card-text {
+    color: #ded4c1;
+}
+
+.footer-divider {
+    background: rgba(237, 216, 146, 0.16);
+}
+
+.footer-nav a {
+    color: #d4cab7;
+}
+
+.footer-copyright {
+    color: #cfc4b0;
+}
