@@ -1320,6 +1320,7 @@ button {
     gap: 0.78rem;
     flex: 1;
     overflow-y: auto;
+    overflow-x: hidden;
     padding-right: 6px;
     scrollbar-width: thin;
     scrollbar-color: rgba(230, 193, 184, 0.35) transparent;
@@ -1338,13 +1339,14 @@ button {
     font-size: 0.875rem;
     font-weight: 500;
     color: #f0ded8;
+    min-width: 0;
 }
 
 .table-dots {
     flex: 1;
     border-bottom: 1.5px dotted rgba(230, 193, 184, 0.25);
     margin: 0 6px;
-    min-width: 12px;
+    min-width: 4px;
 }
 
 /* Botão de Preço Clicável */
